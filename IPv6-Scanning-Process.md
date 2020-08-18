@@ -104,6 +104,7 @@ The remaining 24 bits are the second half of the interface's MAC address and the
 there are therefore n(2^24) possibilities to iterate through, where n is the number of OUIs the attacker wants to scan for.
 This is a feasible space to scan in a relatively short time (between minutes and hours, depending on how stealthy the scan needs to be).
 
+#### DHCPv6 Addresses
 DHCPv6 addresses can be allocated sequentially, in which case the search space is relatively straightforward:
 keep scanning for hosts incrementally until detecting several unresponsive addresses in a row.
 There may be an offset for the initial starting address,
@@ -112,6 +113,7 @@ eg. the first IPv6 address allocated may be `2001:db8::4000` instead of `2001:db
 DHCPv6 best practice recommends that IIDs are allocated at random from the 64-bit space to prevent active scanning;
 a network using DHCPv6 with randomised address allocation has a 64-bit search space and cannot be exhaustively scanned in a feasible amount of time.
 
+#### Manually Allocated Addresses
 Manually allocated addresses could also be allocated sequentially, with lower-order bits being incremented for new addresses.
 This is most commonly done in the final two 16-bit 'words' of an IPv6 address, meaning that at worst, there is a 32-bit search space for this variant of manual addressing;
 this is the same as the IPv4 address space, and could be completed in a feasible amount of time.
