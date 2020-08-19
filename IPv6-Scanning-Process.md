@@ -1,7 +1,7 @@
 # Conducting IPv6 Scans
 
-The main focus of this PhD project is on conducting IPv6 scans for malicious host recruitment.
-Outlining how these scans would be performed in practice seems like a wise starting point.
+The main focus of this initial PhD project is on conducting IPv6 scans for mass host recruitment, from the perspective of an attacker with no pre-existing access to an IPv6-enabled local network.
+Outlining how these scans would be performed in practice seems like a good starting point - it will be much easier to identify mitigations to prevent these attacks as a result.
 
 
 ## Step 1: Get Prefixes from BGPStream Data
